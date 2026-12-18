@@ -1,3 +1,5 @@
+> **Evaluation fork only.** Pinned to upstream Hermes Gadget SDK v0.7.0 at `769f92a6efc1d454bda9504faaed4e39fde45f15`. No firmware was built, installed or tested on a board here. Read [the evaluation and deployment limits](EVALUATION.md) before the upstream instructions below. This fork does not publish binaries and its GitHub Actions are disabled.
+
 <p align="center">
   <img src="docs/images/logo.png" width="64" alt="Hermes Gadget logo">
 </p>
